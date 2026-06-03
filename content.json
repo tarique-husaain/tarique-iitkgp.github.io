@@ -1,0 +1,148 @@
+{
+  "profile": {
+    "name": "Tarique Hussain",
+    "role": "Data Science Lead · Generative AI Specialist",
+    "location": "Abu Dhabi, UAE",
+    "available": true,
+    "availableText": "Open to collaboration",
+    "photo": "profile.jpg",
+    "cv": "Tarique_Hussain_CV.pdf",
+    "email": "tarique.hussain186@gmail.com",
+    "phone": "+971 52 531 6689",
+    "tagline": "Senior Data Scientist with 7 years building production-grade GenAI and ML systems across Healthcare, Banking, Insurance, Manufacturing and Energy.",
+    "socials": [
+      { "label": "LinkedIn", "url": "https://www.linkedin.com/in/tarique-iitkgp/" },
+      { "label": "Kaggle", "url": "https://www.kaggle.com/tarique7" },
+      { "label": "Credly", "url": "https://www.credly.com/users/tarique7" },
+      { "label": "Email", "url": "mailto:tarique.hussain186@gmail.com" }
+    ]
+  },
+
+  "about": [
+    "I'm a Senior Data Scientist and Generative AI specialist who turns frontier research into systems that hold up in production. I currently lead a team building multi-agent deep-research tooling on Falcon models — pushing open systems toward parity with the best closed-source providers.",
+    "My background is a B.Tech (Honours) in Industrial & Systems Engineering from IIT Kharagpur, grounded in maths, analytics and finance, paired with hands-on leadership. I move comfortably from the whiteboard to the eval harness: scoping ambiguous problems, hiring and mentoring, and shipping RAG pipelines, agents, benchmarks and synthetic-data systems that customers rely on."
+  ],
+
+  "highlights": [
+    { "value": "7+", "label": "Years of experience" },
+    { "value": "12", "label": "Kaggle medals (1🥇 7🥈 4🥉)" },
+    { "value": "Top 1%", "label": "Kaggle, worldwide" },
+    { "value": "$15M+", "label": "Client savings identified" }
+  ],
+
+  "experience": [
+    {
+      "role": "Data Science Lead — GenAI Specialist",
+      "org": "AI71.ai",
+      "location": "Abu Dhabi, UAE",
+      "period": "Apr 2025 — Present",
+      "points": [
+        "Lead a team of 5 ML engineers; established robust context-engineering protocols for tool usage, advanced search and orchestration.",
+        "Built a multi-agent deep-research system on Falcon models with performance comparable to leading closed-source providers.",
+        "Driving 10+ agentic AI use cases — multilingual agentic RAG, CV/RFP analyzers, and SAP/Slack agents.",
+        "Built automated systems to detect agent performance regressions and designed evaluations for multi-step reasoning and tool use."
+      ]
+    },
+    {
+      "role": "Senior Data Scientist — Generative AI",
+      "org": "AI71.ai",
+      "location": "Abu Dhabi, UAE",
+      "period": "Apr 2024 — Mar 2025",
+      "points": [
+        "First technical hire — led hiring across multiple levels and owned the Enterprise GenAI product, building a SOTA enterprise RAG system.",
+        "Built a best-in-class PDF parser handling any layout, language and content type — tables, charts and diagrams included.",
+        "Developed ALRAGE, an Arabic-language RAG evaluation benchmark, with the Open Arabic LB team on Hugging Face.",
+        "Collaborated on Falcon LLM training, evaluation, agents and synthetic-data generation within enterprise guardrails."
+      ]
+    },
+    {
+      "role": "Senior Customer Data Scientist",
+      "org": "H2O.ai",
+      "location": "Remote — Delhi, India",
+      "period": "May 2023 — Apr 2024",
+      "points": [
+        "Led data-science support for Fortune 500 companies across APAC and EMEA representing $10M+ in annual revenue.",
+        "Led development of H2O LLM DataStudio — curating fine-tuning datasets for retrieval, reasoning and analytics from any unstructured document.",
+        "Built ScamShield — spotting scams across conversations, messages, emails and ad-hoc requests, powered by h2oGPT.",
+        "Created a one-click summarizer integrated with Slack to digest the latest arXiv research papers."
+      ]
+    },
+    {
+      "role": "Customer Data Scientist",
+      "org": "H2O.ai",
+      "location": "Remote — Delhi, India",
+      "period": "Nov 2021 — Apr 2023",
+      "points": [
+        "Turned a high-churn-risk account into a major success and expansion, improving F1 score from 14% to 80%.",
+        "Built deep customer relationships through regular connects, on-site meetings and deep dives.",
+        "Solved diverse ML problems: HealthcareAI, time-series, anomalous claims, underwriting models and predictive maintenance."
+      ]
+    },
+    {
+      "role": "Decision Scientist",
+      "org": "Innovaccer Analytics",
+      "location": "Noida, India",
+      "period": "Jun 2019 — Nov 2021",
+      "points": [
+        "Owned planning, execution and migration of the complete analytics workflow from on-prem to cloud.",
+        "Built a Readmit Predictor at 78% test AUC, saving $1M through targeted interventions.",
+        "Designed a star-schema data model and 80+ interactive dashboards on Sisense and Power BI.",
+        "Identified $15M+ in potential savings by analyzing Emergency Department visits; automation saved ~16 hours of daily work."
+      ]
+    }
+  ],
+
+  "writing": [
+    {
+      "title": "The Open Arabic LLM Leaderboard 2 — introducing ALRAGE",
+      "source": "Hugging Face",
+      "date": "Feb 2025",
+      "url": "https://huggingface.co/blog/leaderboard-arabic-v2",
+      "desc": "Co-authored work introducing ALRAGE, a native Arabic RAG-evaluation benchmark built from 40 Arabic books with an LLM-as-judge metric."
+    },
+    {
+      "title": "H2O LLM DataStudio: V4.1 Release",
+      "source": "H2O.ai",
+      "date": "Jan 2024",
+      "url": "https://h2o.ai/blog/2024/h2o-llm-datastudio--v4-1-release/",
+      "desc": "The no-code app for LLM data prep I helped lead — curating Q&A and summarization pairs from any document, with six new languages and relevance scoring."
+    }
+  ],
+
+  "competitions": [
+    { "rank": "1st place", "medal": "🥇", "title": "Netflix Appetency Prediction", "desc": "Ensemble of models predicting customer affinity toward Netflix shows.", "stack": "LightGBM · Optuna", "url": "https://www.kaggle.com/competitions/netflix-appetency" },
+    { "rank": "16th place", "medal": "🥈", "title": "Mechanisms of Action (MoA)", "desc": "Deep-learning model predicting a compound's MoA to advance drug discovery.", "stack": "ResNet · TabNet", "url": "https://www.kaggle.com/c/lish-moa" },
+    { "rank": "20th place", "medal": "🥈", "title": "LLM Prompt Recovery", "desc": "Recovering the prompt used to transform a given text.", "stack": "Gemma · Mistral · Fine-tuning", "url": "https://www.kaggle.com/competitions/llm-prompt-recovery" },
+    { "rank": "34th place", "medal": "🥈", "title": "M5 — Walmart Sales Forecasting", "desc": "Hierarchical model forecasting daily unit sales for the next 28 days.", "stack": "LightGBM", "url": "https://www.kaggle.com/c/m5-forecasting-accuracy" },
+    { "rank": "43rd place", "medal": "🥉", "title": "Open Problems — Multimodal", "desc": "Predicting how DNA, RNA and protein measurements co-vary in single-cell integrations.", "stack": "LightGBM · MLPs", "url": "https://www.kaggle.com/competitions/open-problems-multimodal" },
+    { "rank": "66th place", "medal": "🥉", "title": "OpenVaccine — mRNA Degradation", "desc": "Predicting degradation rates at each base of an mRNA candidate vaccine.", "stack": "LightGBM · Conv1D", "url": "https://www.kaggle.com/c/stanford-covid-vaccine" }
+  ],
+
+  "course": {
+    "label": "Course Author",
+    "title": "Distributed Machine Learning & its Implementation",
+    "desc": "An advanced course enabling ML practitioners to build and deploy machine-learning models at scale."
+  },
+
+  "skills": [
+    { "title": "Generative AI", "desc": "RAG-powered apps, model evaluation and benchmarking, agent orchestration and synthetic-data generation." },
+    { "title": "Machine Learning", "desc": "Core ML algorithms across boosted trees and deep learning — from tabular to multimodal." },
+    { "title": "Data Engineering", "desc": "Acquisition of large data, feature extraction, transformation and semantic extraction at scale." },
+    { "title": "Data Visualization", "desc": "Surfacing insight, identifying scope for improvement and building dashboards that drive decisions." }
+  ],
+
+  "tools": ["Python", "GPT", "CrewAI", "LangChain", "AutoML", "Driverless AI", "MLOps", "SQL", "AWS Redshift", "MongoDB", "ElasticSearch", "Power BI", "Git", "JIRA"],
+
+  "education": [
+    { "degree": "B.Tech (Honours), Industrial & Systems Engineering", "org": "IIT Kharagpur", "period": "2019" }
+  ],
+
+  "achievements": [
+    "Kaggle Competitions Master — ranked in the top 1% of Kagglers worldwide.",
+    "AIR 3292 in IIT-JEE Advanced 2015 · AIR 183 in IMU 2015 · AIR 881 in WBJEE 2015.",
+    "Merit-cum-Means Scholarship — awarded to the top 25% of students.",
+    "Rahmani 30 Scholar — 1 of 30 selected for fully-funded IIT-JEE mentorship (2013).",
+    "Core Organizing Member, Kshitij IIT Kharagpur — led a team of 40 students.",
+    "NCC 'B' Certified Cadet — Clean India, Tree Plantation and education initiatives."
+  ]
+}
