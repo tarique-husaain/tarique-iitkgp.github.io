@@ -13,7 +13,7 @@
     "socials": [
       { "label": "LinkedIn", "url": "https://www.linkedin.com/in/tarique-iitkgp/" },
       { "label": "Kaggle", "url": "https://www.kaggle.com/tarique7" },
-      { "label": "Credly", "url": "https://www.credly.com/users/tarique7" },
+      { "label": "CAIS Certified AI Specialist", "url": "https://www.dgbadge.com/certified/member/6757157563" },
       { "label": "Email", "url": "mailto:tarique.hussain186@gmail.com" }
     ]
   },
@@ -98,7 +98,7 @@
       "source": "Hugging Face",
       "date": "Feb 2025",
       "url": "https://huggingface.co/blog/leaderboard-arabic-v2",
-      "desc": "Co-authored work introducing ALRAGE, a native Arabic RAG-evaluation benchmark built from 40 Arabic books with an LLM-as-judge metric."
+      "desc": "Co-authored work introducing ALRAGE, a true native Arabic RAG-evaluation benchmark built from 40 Arabic books with an LLM-as-judge metric."
     },
     {
       "title": "H2O LLM DataStudio: V4.1 Release",
@@ -120,8 +120,9 @@
 
   "course": {
     "label": "Course Author",
-    "title": "Distributed Machine Learning & its Implementation",
-    "desc": "An advanced course enabling ML practitioners to build and deploy machine-learning models at scale."
+    "title": "Distributed Machine Learning & its Implementation with H2O",
+    "desc": "An advanced course on Educative enabling ML practitioners to build and deploy machine-learning models at scale.",
+    "url": "https://www.educative.io/courses/distributed-machine-learning-and-its-implementation-with-h2o"
   },
 
   "skills": [

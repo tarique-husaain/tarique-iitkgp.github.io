@@ -143,6 +143,21 @@ section:first-of-type { border-top: 0; padding-top: 0; }
   margin-bottom: 1.4rem;
 }
 
+/* Collapsible sections */
+details > summary.s-head {
+  cursor: pointer; list-style: none; user-select: none; margin-bottom: 0;
+  display: flex; align-items: center; gap: 0.8rem; transition: color var(--t);
+}
+details > summary.s-head::-webkit-details-marker { display: none; }
+summary.s-head:hover { color: var(--fg-muted); }
+summary.s-head .chev {
+  width: 6px; height: 6px; border-right: 1.5px solid currentColor;
+  border-bottom: 1.5px solid currentColor; transform: rotate(-45deg);
+  transition: transform var(--t); margin-bottom: 2px;
+}
+details[open] > summary.s-head .chev { transform: rotate(45deg); }
+.s-body { padding-top: 1.4rem; }
+
 .prose p { color: var(--fg-muted); margin-bottom: 1.1rem; }
 .prose p:last-child { margin-bottom: 0; }
 .prose strong { color: var(--fg); }
@@ -154,20 +169,69 @@ section:first-of-type { border-top: 0; padding-top: 0; }
 .hl-value { font-family: var(--font-serif); font-weight: 600; font-size: 1.7rem; line-height: 1; }
 .hl-label { font-family: var(--font-sans); font-size: 0.82rem; color: var(--fg-muted); margin-top: 0.3rem; }
 
-/* Experience */
-.job { margin-bottom: 2rem; }
-.job:last-child { margin-bottom: 0; }
-.job-top {
+/* Experience — location journey */
+.journey {
+  display: flex; align-items: center; flex-wrap: wrap; gap: 0.5rem 0.7rem;
+  padding: 0.75rem 0.95rem; margin-bottom: 2rem;
+  background: var(--bg-elev); border: 1px solid var(--rule); border-radius: 8px;
+}
+.leg {
+  display: inline-flex; align-items: center; gap: 0.4rem;
+  font-size: 0.9rem; color: var(--fg-muted); padding: 0.15rem 0.45rem;
+  border-radius: 5px; transition: var(--t); cursor: default;
+}
+.leg-flag { font-size: 1.05rem; line-height: 1; }
+.leg-city { font-family: var(--font-sans); }
+.leg--now { color: var(--fg); font-weight: 500; }
+.leg-now {
+  font-family: var(--font-mono); font-size: 0.6rem; letter-spacing: 0.08em;
+  text-transform: uppercase; color: var(--bg); background: var(--accent);
+  padding: 0.1rem 0.35rem; border-radius: 999px;
+}
+.leg.hot { background: color-mix(in srgb, var(--accent) 15%, transparent); color: var(--fg); }
+.journey-sep { color: var(--fg-faint); font-size: 0.85rem; }
+
+/* Experience — company blocks with timeline */
+.companies { display: flex; flex-direction: column; gap: 1.6rem; }
+.company {
+  border: 1px solid var(--rule); border-radius: 8px; padding: 1.2rem 1.3rem;
+  transition: border-color var(--t), background var(--t);
+}
+.company.hot, .company:hover { border-color: var(--rule-strong); }
+.company--now { border-left: 2px solid var(--accent); }
+.company-head {
+  display: flex; justify-content: space-between; align-items: baseline;
+  gap: 1rem; flex-wrap: wrap; margin-bottom: 1rem;
+}
+.company-name { font-weight: 600; font-size: 1.18rem; letter-spacing: -0.01em; }
+.company-loc {
+  display: inline-flex; align-items: center; gap: 0.35rem; margin-left: 0.7rem;
+  font-family: var(--font-sans); font-size: 0.82rem; color: var(--fg-muted);
+}
+.company-flag { font-size: 0.95rem; }
+.company-period { font-family: var(--font-mono); font-size: 0.74rem; color: var(--fg-faint); white-space: nowrap; }
+
+.roles { position: relative; padding-left: 1.3rem; }
+.roles::before {
+  content: ''; position: absolute; left: 3px; top: 6px; bottom: 6px;
+  width: 1px; background: var(--rule-strong);
+}
+.role { position: relative; padding-bottom: 1.2rem; }
+.role:last-child { padding-bottom: 0; }
+.role::before {
+  content: ''; position: absolute; left: -1.3rem; top: 7px; width: 7px; height: 7px;
+  border-radius: 50%; background: var(--bg); border: 1.5px solid var(--rule-strong);
+}
+.company--now .role:first-child::before { border-color: var(--accent); background: var(--accent); }
+.role-top {
   display: flex; justify-content: space-between; align-items: baseline;
   gap: 1rem; flex-wrap: wrap;
 }
-.job-role { font-weight: 600; font-size: 1.12rem; letter-spacing: -0.01em; }
-.job-period { font-family: var(--font-mono); font-size: 0.76rem; color: var(--fg-faint); white-space: nowrap; }
-.job-org { color: var(--fg-muted); font-size: 0.95rem; margin: 0.1rem 0 0.7rem; }
-.job-org em { font-style: italic; }
-.job ul { list-style: none; display: flex; flex-direction: column; gap: 0.45rem; }
-.job li { position: relative; padding-left: 1.1rem; color: var(--fg-muted); font-size: 0.98rem; }
-.job li::before { content: '–'; position: absolute; left: 0; color: var(--accent); }
+.role-name { font-weight: 600; font-size: 1.04rem; }
+.role-period { font-family: var(--font-mono); font-size: 0.74rem; color: var(--fg-faint); white-space: nowrap; }
+.role-points { list-style: none; display: flex; flex-direction: column; gap: 0.4rem; margin-top: 0.5rem; }
+.role-points li { position: relative; padding-left: 1.1rem; color: var(--fg-muted); font-size: 0.96rem; }
+.role-points li::before { content: '–'; position: absolute; left: 0; color: var(--accent); }
 
 /* Writing */
 .post { display: block; padding: 1rem 0; border-bottom: 1px solid var(--rule); text-decoration: none; }
@@ -183,23 +247,40 @@ section:first-of-type { border-top: 0; padding-top: 0; }
 .post:hover .post-title { color: var(--link-hover); text-decoration-color: currentColor; }
 .post-desc { color: var(--fg-muted); font-size: 0.95rem; margin-top: 0.3rem; }
 
-/* Competitions */
-.comp { display: grid; grid-template-columns: auto 1fr; gap: 0.2rem 0.9rem;
-  padding: 0.85rem 0; border-bottom: 1px solid var(--rule); }
-.comp:last-of-type { border-bottom: 0; }
-.comp-medal { font-size: 1.05rem; line-height: 1.4; }
-.comp-rank { font-family: var(--font-mono); font-size: 0.72rem; color: var(--fg-faint); grid-column: 2; }
-.comp-title { grid-column: 2; font-weight: 600; font-size: 1.02rem; }
-.comp-title a { color: var(--fg); text-decoration-color: color-mix(in srgb, var(--link) 30%, transparent); }
-.comp-title a:hover { color: var(--link-hover); }
-.comp-desc { grid-column: 2; color: var(--fg-muted); font-size: 0.93rem; }
-.comp-stack { grid-column: 2; font-family: var(--font-mono); font-size: 0.72rem; color: var(--fg-faint); margin-top: 0.15rem; }
+/* Competitions — cards */
+.comps {
+  display: grid; grid-template-columns: repeat(auto-fill, minmax(248px, 1fr));
+  gap: 0.9rem;
+}
+.comp {
+  display: flex; flex-direction: column; gap: 0.4rem;
+  border: 1px solid var(--rule); border-radius: 8px; padding: 1rem 1.15rem;
+  background: var(--bg); text-decoration: none; color: inherit; transition: var(--t);
+}
+a.comp:hover { border-color: var(--accent); background: var(--bg-elev); }
+.comp-top { display: flex; align-items: center; gap: 0.5rem; }
+.comp-medal { font-size: 1rem; line-height: 1; }
+.comp-rank { font-family: var(--font-mono); font-size: 0.7rem; color: var(--fg-faint); letter-spacing: 0.02em; }
+.comp-title { font-weight: 600; font-size: 1.02rem; line-height: 1.25; }
+a.comp:hover .comp-title { color: var(--link-hover); }
+.comp-desc { color: var(--fg-muted); font-size: 0.9rem; flex: 1; }
+.comp-stack {
+  font-family: var(--font-mono); font-size: 0.68rem; color: var(--fg-faint);
+  padding-top: 0.55rem; margin-top: 0.15rem; border-top: 1px solid var(--rule);
+}
 
-.course { margin-top: 1.6rem; padding: 1.1rem 1.3rem; background: var(--bg-elev);
-  border-radius: 6px; border: 1px solid var(--rule); }
-.course-label { font-family: var(--font-mono); font-size: 0.72rem; letter-spacing: 0.1em;
+/* Course — feature link */
+.course {
+  display: block; margin-top: 1.4rem; padding: 1.1rem 1.3rem; background: var(--bg-elev);
+  border-radius: 8px; border: 1px solid var(--rule); text-decoration: none; color: inherit;
+  transition: var(--t);
+}
+a.course:hover { border-color: var(--accent); }
+.course-label { font-family: var(--font-mono); font-size: 0.7rem; letter-spacing: 0.1em;
   text-transform: uppercase; color: var(--accent); margin-bottom: 0.3rem; }
-.course-title { font-weight: 600; font-size: 1.05rem; }
+.course-title { font-weight: 600; font-size: 1.06rem; }
+.course-go { color: var(--accent); transition: var(--t); display: inline-block; }
+a.course:hover .course-go { transform: translateX(3px); }
 .course-desc { color: var(--fg-muted); font-size: 0.93rem; margin-top: 0.25rem; }
 
 /* Skills */
