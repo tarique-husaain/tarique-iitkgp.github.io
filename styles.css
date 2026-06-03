@@ -169,36 +169,8 @@ details[open] > summary.s-head .chev { transform: rotate(45deg); }
 .hl-value { font-family: var(--font-serif); font-weight: 600; font-size: 1.7rem; line-height: 1; }
 .hl-label { font-family: var(--font-sans); font-size: 0.82rem; color: var(--fg-muted); margin-top: 0.3rem; }
 
-/* Experience — location journey */
-.journey {
-  display: flex; align-items: center; flex-wrap: wrap; gap: 0.5rem 0.7rem;
-  padding: 0.75rem 0.95rem; margin-bottom: 2rem;
-  background: var(--bg-elev); border: 1px solid var(--rule); border-radius: 8px;
-}
-.leg {
-  display: inline-flex; align-items: center; gap: 0.4rem;
-  font-size: 0.9rem; color: var(--fg-muted); padding: 0.15rem 0.45rem;
-  border-radius: 5px; transition: var(--t); cursor: default;
-}
-.leg-flag { font-size: 1.05rem; line-height: 1; }
-.leg-city { font-family: var(--font-sans); }
-.leg--now { color: var(--fg); font-weight: 500; }
-.leg-now {
-  font-family: var(--font-mono); font-size: 0.6rem; letter-spacing: 0.08em;
-  text-transform: uppercase; color: var(--bg); background: var(--accent);
-  padding: 0.1rem 0.35rem; border-radius: 999px;
-}
-.leg.hot { background: color-mix(in srgb, var(--accent) 15%, transparent); color: var(--fg); }
-.journey-sep { color: var(--fg-faint); font-size: 0.85rem; }
-
-/* Experience — company blocks with timeline */
-.companies { display: flex; flex-direction: column; gap: 1.6rem; }
-.company {
-  border: 1px solid var(--rule); border-radius: 8px; padding: 1.2rem 1.3rem;
-  transition: border-color var(--t), background var(--t);
-}
-.company.hot, .company:hover { border-color: var(--rule-strong); }
-.company--now { border-left: 2px solid var(--accent); }
+/* Experience — company groups (no outer box) with a role timeline */
+.companies { display: flex; flex-direction: column; gap: 2.2rem; }
 .company-head {
   display: flex; justify-content: space-between; align-items: baseline;
   gap: 1rem; flex-wrap: wrap; margin-bottom: 1rem;
@@ -214,7 +186,7 @@ details[open] > summary.s-head .chev { transform: rotate(45deg); }
 .roles { position: relative; padding-left: 1.3rem; }
 .roles::before {
   content: ''; position: absolute; left: 3px; top: 6px; bottom: 6px;
-  width: 1px; background: var(--rule-strong);
+  width: 1px; background: var(--rule);
 }
 .role { position: relative; padding-bottom: 1.2rem; }
 .role:last-child { padding-bottom: 0; }
@@ -306,6 +278,48 @@ a.course:hover .course-go { transform: translateX(3px); }
 .awards li { position: relative; padding-left: 1.3rem; color: var(--fg-muted); font-size: 0.98rem; }
 .awards li::before { content: '✦'; position: absolute; left: 0; color: var(--accent); font-size: 0.8rem; top: 0.2rem; }
 .awards strong { color: var(--fg); }
+
+/* ---------- "Beyond the CV" page ---------- */
+.s-nav .s-nav-feat { color: var(--link); margin-top: 0.5rem; }
+.s-nav .s-nav-feat:hover, .s-nav .s-nav-feat.active { color: var(--link-hover); border-bottom-color: var(--accent); }
+.s-namelink { text-decoration: none; }
+.s-namelink:hover .s-name { color: var(--link); }
+
+.kicker {
+  font-family: var(--font-mono); font-size: 0.74rem; font-weight: 500;
+  letter-spacing: 0.14em; text-transform: uppercase; color: var(--accent);
+  margin-bottom: 0.8rem;
+}
+
+/* Personal timeline */
+.life { position: relative; padding-left: 1.3rem; }
+.life::before {
+  content: ''; position: absolute; left: 3px; top: 6px; bottom: 6px;
+  width: 1px; background: var(--rule);
+}
+.life-item { position: relative; padding-bottom: 1.1rem; }
+.life-item:last-child { padding-bottom: 0; }
+.life-item::before {
+  content: ''; position: absolute; left: -1.3rem; top: 7px; width: 7px; height: 7px;
+  border-radius: 50%; background: var(--bg); border: 1.5px solid var(--rule-strong);
+}
+.life-item:first-child::before { border-color: var(--accent); background: var(--accent); }
+.life-year { font-family: var(--font-mono); font-size: 0.74rem; color: var(--accent); }
+.life-text { color: var(--fg-muted); font-size: 0.98rem; margin-top: 0.1rem; }
+
+/* Photo gallery */
+.gallery { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 0.7rem; }
+.gallery figure { margin: 0; }
+.gallery img {
+  width: 100%; height: 170px; object-fit: cover; border-radius: 6px;
+  border: 1px solid var(--rule); filter: grayscale(35%); transition: filter 400ms ease;
+}
+.gallery img:hover { filter: none; }
+.gallery figcaption { font-family: var(--font-sans); font-size: 0.78rem; color: var(--fg-faint); margin-top: 0.35rem; }
+.gallery-empty { color: var(--fg-faint); font-size: 0.95rem; }
+.gallery-empty code { font-family: var(--font-mono); font-size: 0.85em; color: var(--fg-muted); }
+
+.back-home { margin-top: 2.4rem; font-size: 0.95rem; }
 
 /* Footer */
 .foot { margin-top: 3rem; padding-top: 1.6rem; border-top: 1px solid var(--rule);

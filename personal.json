@@ -1,0 +1,31 @@
+{
+  "title": "Beyond the CV",
+  "intro": "A corner for the things a résumé leaves out — what I'm into right now, the occasional note I write, a more human timeline, and photos from beyond the desk. A work in progress, like the rest of us.",
+
+  "now": [
+    "Building and breaking multi-agent systems — mostly on weekends, mostly for fun. Kaggle competitions and research on GenAI is something I am passionate about."
+  ],
+
+  "writing": [
+    {
+      "title": "Coming soon — your first personal post",
+      "date": "2026",
+      "url": "#",
+      "desc": "---"
+    }
+  ],
+
+  "timeline": [
+    { "year": "2024", "text": "Packed up and moved to Abu Dhabi 🇦🇪 to join AI71.ai as a Founding Engineer building the future of GenAI in UAE — new country, new chapter." },
+    { "year": "2022", "text": "Joined H2O.ai and learned amazing things about GenAI and ML from the best in the business (Kaggle Grandmasters and Masters)"},
+    { "year": "2019", "text": "Graduated from IIT Kharagpur and started in data science." },
+    { "year": "2015", "text": "Began my college journey at IIT Kharagpur after Rahmani 30 grind."}
+  ],
+
+  "interests": [
+    "Kaggle Competitions and research on GenAI",
+    "Science fiction books and movies are my go to when I need to relax and escape from the real world."
+  ],
+
+  "photos": []
+}
